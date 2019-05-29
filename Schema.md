@@ -64,7 +64,7 @@
 + index on `follow_list_id`
 + index on `coin_id`
 
-## 'portfolio
+## portfolio
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null                  |
@@ -74,7 +74,7 @@
 
 + index on `user_id`
 
-## 'portfolio_coins
+## portfolio_coins
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null                  |
