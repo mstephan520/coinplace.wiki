@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     followList: {
@@ -65,3 +66,4 @@
   },
   session: { userId: 10 }
 }
+```
