@@ -25,10 +25,10 @@
 
 ### `portfolio_coins`
 + `GET /api/portfolio_coins` - returns all portfolio coins for user_id // does this need to be nested under user_id?
-+ `GET /api/chirps/:id` - returns single portfolio coin
++ `GET /api/portfolio_coins/:id` - returns single portfolio coin
 + `POST /api/portfolio_coins` - adds coin to a portfolio
-+ `PATCH /api/chirps/:id` - edits a portfolio coin
-+ `DELETE /api/chirps/:id` - removes a portfolio coin
++ `PATCH /api/portfolio_coins/:id` - edits a portfolio coin
++ `DELETE /api/portfolio_coins/:id` - removes a portfolio coin
 
 
 ### `followed_coins`
